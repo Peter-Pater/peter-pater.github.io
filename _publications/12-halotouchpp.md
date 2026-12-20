@@ -1,5 +1,5 @@
 ---
-title: "HaloTouch++: Towards Portable and Condition-Tolerant Surface Touch Input for Mixed Reality (To Appear)"
+title: "HaloTouch++: Towards Portable and Condition-Tolerant Surface Touch Input for Mixed Reality"
 collection: publications
 permalink: /publications/halotouchpp
 excerpt: "We introduce HaloTouch++, a reflector assisted mixed-reality touch input technique that enables low lift-off, water-tolerant and finger profile modified interactions on handheld surfaces."

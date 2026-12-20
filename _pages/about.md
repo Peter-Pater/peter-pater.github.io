@@ -24,9 +24,8 @@ Before UBC, I received my M.S. in Computer Science and Engineering at <a href="h
   .pubs h2 { margin-bottom: 1rem; }
   .pub-item {
     display: flex; gap: 1rem; align-items: flex-start;
-    padding: 0.8rem; border-top: solid; border-width: 1px 0 0 0; border-color: var(--pub-border, #e5e7eb);
+    padding: 0.9rem 0.8rem; border-top: solid; border-width: 1px 0 0 0; border-color: var(--pub-border, #e5e7eb);
     background: var(--pub-bg, #fff);
-    /* margin-bottom: 0.9rem; */
   }
   .pub-thumb {
     flex: 0 0 200px; width: 200px; height: 150px; overflow: hidden; border-radius: 10px;
@@ -34,11 +33,11 @@ Before UBC, I received my M.S. in Computer Science and Engineering at <a href="h
   }
   .pub-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .pub-body { flex: 1; min-width: 0; }
-  .pub-title {
-    font-weight: 600; margin: 0 0 0.1rem; line-height: 1.25;
+  .pubs .pub-title {
+    font-weight: 600; margin: 0 0 0.35rem; line-height: 1.3;
   }
-  .pub-desc { margin: 0 0 0.1rem; }
-  .pub-cite {
+  .pubs .pub-desc { margin: 0; line-height: 1.45; }
+  .pubs .pub-cite {
     font-size: 0.95em; color: var(--pub-cite-color, #4b5563); margin: 0;
   }
   /* Small screens */
@@ -51,6 +50,19 @@ Before UBC, I received my M.S. in Computer Science and Engineering at <a href="h
 <div class="pubs" id="selected-publications">
   <h2>Selected Publications</h2>
   <p>Please see a full list of my publications <a href="/publications" style="text-decoration:none">HERE</a> or download my <a href="/files/xincheng_huang_cv.pdf" style="text-decoration:none">CV</a></p>
+
+  <!-- Spatial Teammates (CHI 2027) -->
+  <div class="pub-item">
+    <a class="pub-thumb" href="/publications/spatialteammates">
+      <img src="/images/thumbnails/spatialteammates_tn.png" alt="Spatial Teammates thumbnail">
+    </a>
+    <div class="pub-body">
+      <p class="pub-title">
+        <a href="/publications/spatialteammates" style="text-decoration:none">Spatial Teammates: Orchestrating Multi-Agent Workflows in XR through Spatially Situated Embodied Agents (To Appear)</a>
+      </p>
+      <p class="pub-desc"><u>Xincheng Huang</u>, Zhongwei Zhao, Xun Qian, Nels Numan, Xiang 'Anthony' Chen, Qiuxuan Wu, Robert Xiao, David Kim, and Ruofei Du. In Proc. CHI' 27. ACM, New York, NY, USA (To Appear). [<a href="/publications/spatialteammates">Details</a>]</p>
+    </div>
+  </div>
 
   <!-- GaussianNexus (UIST 2025) -->
   <div class="pub-item">
